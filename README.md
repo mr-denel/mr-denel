@@ -17,9 +17,12 @@ I appreciate clean code, efficient solutions, well-structured systems, and the e
 
 ### Tech Stack
 
-**Languages:** C++, Python, JavaScript, TypeScript, HTML, CSS
-**Frameworks & Libraries:** React, React Native, Expo
+**Languages:** Dart, C++, Python, JavaScript, TypeScript, HTML, CSS
+
+**Frameworks & Libraries:** Swift,React, React Native, Expo
+
 **Backend & Database:** Node.js, Supabase, PostgreSQL
+
 **Development Tools:** Git, GitHub, Visual Studio Code, Xcode
 
 ### Areas of Interest
