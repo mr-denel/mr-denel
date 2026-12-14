@@ -36,7 +36,11 @@ I appreciate clean code, efficient solutions, well-structured systems, and the e
 ### Development Principles
 
 **Clean Code** — Prioritizing readability, consistency, and maintainability.
+
 **Scalability** — Considering structure and long-term flexibility when designing applications.
+
 **Efficiency** — Building practical solutions with an emphasis on performance and simplicity.
+
 **User Experience** — Creating intuitive and functional digital experiences.
+
 **Engineering** — Applying structured approaches to software design, development, and problem-solving.
