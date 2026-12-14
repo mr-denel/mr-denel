@@ -6,14 +6,6 @@ My interests cover various aspects of software development, including applicatio
 
 I appreciate clean code, efficient solutions, well-structured systems, and the engineering principles that make software reliable and maintainable.
 
-### About
-
-- Information Technology Student
-- Software Development
-- Application Development
-- System Design and Architecture
-- Programming and Problem Solving
-- Technology and Innovation
 
 ### Tech Stack
 
@@ -36,14 +28,3 @@ I appreciate clean code, efficient solutions, well-structured systems, and the e
 - User Interface and Experience Design
 - System Development
 
-### Development Principles
-
-**Clean Code** — Prioritizing readability, consistency, and maintainability.
-
-**Scalability** — Considering structure and long-term flexibility when designing applications.
-
-**Efficiency** — Building practical solutions with an emphasis on performance and simplicity.
-
-**User Experience** — Creating intuitive and functional digital experiences.
-
-**Engineering** — Applying structured approaches to software design, development, and problem-solving.
